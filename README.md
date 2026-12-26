@@ -10,7 +10,7 @@ I build dependable WordPress websites, troubleshoot complex production problems,
 
 | 1,000+ | 800+ | Since 2018 |
 | :---: | :---: | :---: |
-| Completed Fiverr orders | Client reviews | Independent development |
+| Completed Fiverr orders | Five-star Fiverr reviews | Independent development |
 
 ## What I do
 
@@ -24,12 +24,12 @@ I build dependable WordPress websites, troubleshoot complex production problems,
 
 WordPress · WooCommerce · PHP · MySQL · JavaScript · HTML · CSS · AJAX · REST APIs · Elementor · Divi
 
-## Featured work
+## Selected work
 
-My [professional portfolio](https://waleed27.github.io/) showcases 16 client website projects and 42 full-page screenshots, including web applications, e-commerce, business websites and agency projects. The [portfolio repository](https://github.com/waleed27/waleed27.github.io) contains the public portfolio website, not proprietary client source code.
+My [professional portfolio](https://waleed27.github.io/) features a selection of 16 client website projects and 42 full-page screenshots from my wider body of work. The [portfolio repository](https://github.com/waleed27/waleed27.github.io) contains the public portfolio website, not proprietary client source code.
 
 ## Let's work together
 
-Based in Pakistan, available for international remote roles across US and UK time zones. Open to long-term WordPress development, technical support, website maintenance and agency collaboration.
+Based in Pakistan, available for international remote work across US and UK time zones. Open to long-term WordPress development, technical support, website maintenance and agency collaboration.
 
-[**View my résumé**](https://waleed27.github.io/resume.html) · [**Connect on LinkedIn**](https://www.linkedin.com/in/muhammad-waleed-781091132/)
+[**Visit my website and get in touch**](https://waleed27.github.io/#contact) · [**Connect on LinkedIn**](https://www.linkedin.com/in/muhammad-waleed-781091132/)
